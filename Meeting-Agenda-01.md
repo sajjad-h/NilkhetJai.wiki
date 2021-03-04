@@ -2,12 +2,12 @@
 Date/Location: 26-February-2021 at 10:00pm in google meet
 
 ### Attentandees
-* 1. Nusrat Jahan Rose
-* 1. Mohammad Sajjad Hossain Nazmul
-* 1. Nazmul Ahsan
-* 1. Md. Hemal Rahman
-* 1. S M Mehadi Hasan
-* 1. Motiur Rahman Munna
+* Nusrat Jahan Rose
+* Mohammad Sajjad Hossain Nazmul
+* Nazmul Ahsan
+* Md. Hemal Rahman
+* S M Mehadi Hasan
+* Motiur Rahman Munna
 
 ### Information Updates/Reminders
 * The next 6-8 weeks, we are going to work on a project.
