@@ -6,7 +6,7 @@ Date/Location: 26-February-2021 at 10:00pm in google meet
 * Mohammad Sajjad Hossain Nazmul
 * Nazmul Ahsan
 * Md. Hemal Rahman
-* S M Mehadi Hasan
+* S M Mehedi Hasan
 * Motiur Rahman Munna
 
 ### Information Updates/Reminders
