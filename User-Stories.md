@@ -30,8 +30,7 @@ The book is not available
 
 Motiur's User stories :
 
-# 1. Users can request a book to make it available
-
+# 3. Users can request a book to make it available
 
 As a user
 I want to request a book to make it available
@@ -44,7 +43,7 @@ Please connect to the internet.
 Server maintenance is going on.
 
 
-# 2. Users can share a book with someone on social media
+# 4. Users can share a book with someone on social media
 
 As a user
 I want to share a book with someone/everyone on social media.
@@ -59,8 +58,9 @@ Server maintenance is going on.
 
 Nusrat's User stories : 
 
-User Stories-1
-# Project Name: Nilkhet Jai
+User Stories
+# 5. Users can place order from the cart
+
 As a user
 I want to place the order from the cart
 So that, I can get the order information and get the order in time
@@ -76,8 +76,9 @@ This book is not available.
 If you don’t select any book you can’t order.
 
 
-User Stories-2
-# Project Name: Nilkhet Jai
+User Stories
+# 6. Users can make their own wishlist
+
 As a user
 I want to make my own wishlist
 So that I can search for books easily in my wishlist and buy books later from my own wishlist.
@@ -89,8 +90,8 @@ Please connect to the internet.
 For return please log in.
 Book already added in wishlist.
 
-User Stories-3
-# Project Name: Nilkhet Jai
+User Stories
+# 7. Users can return a book with some percentage
 As a user
 I want to return a book with some percentage
 So that, I get some money back and get rid of unused books.
@@ -105,8 +106,8 @@ For return please log in.
 
 Ahsan user stories :
 
-User Stories-1
-# Project Name: Nilkhet Jai
+User Stories
+# 8. Users can write a blog post
 As a user
 I want to write a blog post about reading books sharing the experience of reading
 Such that someone gets interested to read books
@@ -119,8 +120,8 @@ For sharing experiences please login
 
 
 
-User Stories-2
-# Project Name: Nilkhet Jai
+User Stories
+# 9. Users can post previously used book to sell
 As a user
 I want to post my previous used books to sell
 So that, I can sell these books to whom the books need
@@ -134,8 +135,9 @@ For sell please login
 Admin doesn’t approve particular user requests. Maybe the particular user breaks some of the privacy policy rules.
 
 
-User Stories-3
-**# Project Name: Nilkhet Jai**
+User Stories
+# 10. Users can gift a book
+ 
 As a user 
 I want to gift book/stationery to someone with proper gift wrapping 
 Confirmation:
@@ -150,8 +152,8 @@ Can’t get the expected book to his/her price range.
 
 
 Hemal's user stories : 
-User Stories-1
-# Project Name: Nilkhet Jai
+User Stories
+# 11. Users can upload a bio
 
 As a user 
 
@@ -190,8 +192,8 @@ Please login to see the books that you like.
 
 Mehedi’s User stories : 
 
-User Stories-1
-# Project Name: Nilkhet Jai
+User Stories
+# 12. Users can search books by prices range.
 
 As a user 
 
@@ -210,8 +212,8 @@ Please connect to the internet.
 Please login to see the books that you search.
 
 
-User Stories-2
-# Project Name: Nilkhet Jai
+User Stories
+# 13. Users can book a very rare book
 
 As a user 
 
