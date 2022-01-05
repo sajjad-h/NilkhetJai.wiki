@@ -3,14 +3,23 @@ Sajjad's user stories :
 # 1. user can see books that are available
 
 As a user
-I want to see books in the catalog with various categories/subcategories 
+
+I want to see books in the catalog with various categories/subcategories
+
 So that, I can order books of my need from the catalog.
+
 Confirmation:
+
           Success:
+
 Show the books to the user.
+
 Show books to the user according to their demand.
+
           Failure:
+
 Please connect to the internet.
+
 Server maintenance is going on
 
 # 2. user can add the book to his cart
