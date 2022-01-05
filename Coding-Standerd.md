@@ -12,7 +12,7 @@ class NilkhetJai {
         ...
     }
   
-    int Geek(int a, float b){
+    int NilkhetJai(int a, float b){
       
         ... for (int i = 0; i < Field; i++){
             ....
@@ -26,7 +26,7 @@ class NilkhetJai
     { // Constructor
         ...
     }
-    int Geek(int a, float b)
+    int NilkhetJai(int a, float b)
     {
         ... for (int i = 0; i < Field; i++)
         {
@@ -58,7 +58,7 @@ class NilkhetJai {
         d = 3.14;
     }
   
-    int Geek(int a, float b)
+    int NilkhetJai(int a, float b)
     {
         // Must initialize local variables
         int l = 0; 
@@ -166,7 +166,7 @@ public class NilkhetJai {
     /**
      * constructor documentation comment...
      */
-    public Geek(){
+    public NilkhetJai(){
         ...
     }
   
