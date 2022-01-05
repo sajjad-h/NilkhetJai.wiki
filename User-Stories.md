@@ -1,6 +1,6 @@
 Sajjad's user stories : 
 
-**# 1. user can see books that are available **
+# 1. user can see books that are available
 
 As a user
 I want to see books in the catalog with various categories/subcategories 
