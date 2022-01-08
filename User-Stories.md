@@ -232,3 +232,19 @@ Successfully notifying the user.
 Failure:
 Please connect to the internet.
 Please login to see the books that you like.
+
+
+
+Motiur's User stories :
+
+# 14. Users can add a book
+
+As a user
+I want to request to add a book
+So that others can place orders when needed.
+Confirmation:
+          Success:
+Successfully requested a book to add. Thank You for the request, book added.
+          Failure:
+Please connect to the internet.
+Server maintenance is going on.
