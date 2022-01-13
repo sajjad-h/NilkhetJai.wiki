@@ -10,9 +10,9 @@ Date/Location: 13-January-2022 at 12:30pm in CSE Department
 * Sajjad will complete adding to card feature.
 * Motiur will update the make available feature to request for make available & complete it as our design.
 
-Start Time: 03:00pm
+Start Time: 12:30pm
 
-End Time: :05:00pm
+End Time: :2:00pm
 
 ### Details
 * Made plan about API creation
