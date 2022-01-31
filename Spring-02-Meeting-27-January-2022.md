@@ -1,19 +1,20 @@
-Meeting minutes & Agenda
+### Meeting minutes & Agenda
 Date/Location: 27-January-2022 at 9:00pm in Zoom meeting
 
-Attendees
-Md. Motiur Rahman
-Nusrat Jahan Rose
-Mohammad Sajjad Hossain Nazmul
-Information Updates/Reminders
-Everyone should be able to update git, github wiki, Trello, Slack & toggle.
-Start Time: 11:30pm
+### Attendees
+* Md. Motiur Rahman
+* Nusrat Jahan Rose
+* Mohammad Sajjad Hossain 
+* Nazmul Ahsan
 
-End Time: 12:30am
+### Information Updates/Reminders
+* Everyone should be able to update git, github wiki, Trello, Slack & toggle.
 
-Details
-Discussion about api connectivity
-Use React and android app using api
-Decisions
-Nusrat and Ahasn will handle react part
-Sajjad and motiur will give api
+Start Time: 9:00pm
+
+End Time: 10:00pm
+
+### Details
+* Discussion about features, test-code, coding documentation.
+### Decisions
+* Everyone should check their own test codes.
